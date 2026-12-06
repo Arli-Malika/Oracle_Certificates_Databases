@@ -13,6 +13,4 @@ This repository contains certificates of Oracle Academy courses on Databases.
 
 **Total completed so far: 5h 46m**
 
-## Repository structure
 
-- `certificates/` -  screenshots of the Oracle page that show "Completed"
