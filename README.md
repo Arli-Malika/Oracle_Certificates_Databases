@@ -12,8 +12,11 @@ This repository contains certificates of Oracle Academy courses on Databases.
 | 4 | MySQL Explorer | Learning Path | 1h 10m | Completed |
 | 5 | Oracle AI Database Foundations Associate | Course | 4h 36m | Completed |
 | 6 | Oracle Data Center Technician - I Foundations Associate | Course | 5h 39m | Completed |
+| 7 | Oracle APEX: Empowering Low Code Apps with AI | Course | 3h 39m | Completed |
 
-**Total completed so far: 16h 1m**
+**Total completed: 19h 40m**
+
+
 
 
 
